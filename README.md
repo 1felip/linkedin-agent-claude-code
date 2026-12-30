@@ -1,3 +1,7 @@
+<p align="center">
+  <img src=".github/icon.png" alt="LinkedIn Agent" width="140">
+</p>
+
 # Agente de LinkedIn para Claude Code
 
 Um assistente pessoal de LinkedIn que roda no seu computador, dentro do [Claude Code](https://code.claude.com/docs/en/overview). Ele analisa e melhora o seu perfil, escreve posts e sugere comentários no feed, sempre adaptado à sua área de atuação. **Nada é publicado ou salvo no LinkedIn sem a sua aprovação explícita.**
